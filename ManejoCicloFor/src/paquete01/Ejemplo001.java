@@ -16,11 +16,14 @@ public class Ejemplo001 {
      */
     public static void main(String[] args) {
         String cadenaFinal = "";
-        for (int i = 1; i <= 10; i++) {
+        for (int i = 11; i <= 10; i++) {
             
             cadenaFinal = String.format("%s%d\n", 
                     cadenaFinal,i);
-        }
+        }/*
+        No se ingresa al primer for ya que al momento de cambiar el valor de i a 10 
+        no cumple con la condiocion de i<=10
+        */
         
         for (int i = 1; i < 11; i++) {
             cadenaFinal = String.format("%s%d\n", 
