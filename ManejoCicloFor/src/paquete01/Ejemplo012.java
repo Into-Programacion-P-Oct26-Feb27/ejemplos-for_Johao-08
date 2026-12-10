@@ -22,19 +22,19 @@ public class Ejemplo012 {
         int suma2 = 0;
       
         for (int i = 0; i < 10; i += 5) {
-            informe5 = String.format("%s%d\n",informe5,i);
+            informe5 = String.format("%s\n%d",informe5,i);
             suma1 = suma1 + i;
         }
                 
         
         for (int i = 0; i < 10; i += 3) {
-            informe3 = String.format("%s%d\n",informe3,i);
+            informe3 = String.format("%s\n%d",informe3,i);
             suma2 = suma2 + i;
             
         }
         
         
-        System.out.printf("%sLa suma es igual a: %d\n%sLa suma es igual a: %d\n",
+        System.out.printf("%s\nLa suma es igual a: %d\n%s\nLa suma es igual a: %d\n",
                 informe5,suma1, 
                 informe3, suma2);
     }

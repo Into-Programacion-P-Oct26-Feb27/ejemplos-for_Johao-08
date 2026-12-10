@@ -10,4 +10,15 @@ package paquete01;
  */
 public class Ejemplo082 {
     
+    public static void main(String[] args) {
+               
+        for (int i = 1; i <= 100; i++) {
+            System.out.printf("%d\n",i);
+            
+            for (int contador = 1; contador <= i; contador++) {
+                
+                System.out.printf("->%d\n", contador);
+            }
+        }
+    }
 }
