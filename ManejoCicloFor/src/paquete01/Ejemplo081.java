@@ -14,7 +14,7 @@ public class Ejemplo081 {
 
         for (int i = 1; i <= 5; i++) {
 
-            System.out.println();
+            System.out.println(); // Es un salto de linea 
         }
         System.out.println("Fin");
 
